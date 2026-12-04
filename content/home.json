@@ -1,0 +1,73 @@
+{
+  "name": "G.t. 霁天",
+  "signature": "过去的事就过去吧。",
+  "identity": "Computational Mathematics & Artificial Intelligence",
+  "url": "https://onbigion13.github.io",
+  "description": "G.t. 霁天 — Computational Mathematics & Artificial Intelligence.",
+  "intro": "So, so you think you can tell Heaven from Hell\n那么 那么你认为你可以区分天堂与地狱\nblue skies from pain\n在伤痛中辨别蓝天",
+  "introDark": "The lunatic is in the hall\n精神分裂者在大厅里\nThe lunatics are in my hall\n精神分裂的人们在我的回廊上",
+  "sections": [
+    {
+      "slug": "about", "emoji": "🧭", "title": "About Me",
+      "description": "Research background, education, and personal interests.",
+      "linkLabel": "Read about me",
+      "bullets": [
+        "Computational mathematics researcher with a Ph.D. from Jilin University.",
+        "Experience spanning neural architectures, computer vision, spiking neural networks, and model robustness.",
+        "Currently studying video understanding and world models for manipulation scenarios."
+      ]
+    },
+    {
+      "slug": "skills", "emoji": "🛠️", "title": "Technical Skills",
+      "description": "Programming, AI frameworks, and research engineering.",
+      "linkLabel": "View technical skills",
+      "bullets": [
+        "Python, C/C++, C#, Rust, HTML, and LaTeX.",
+        "PyTorch, PyTorch Lightning, Hugging Face, SpikingJelly, and OpenCV.",
+        "C++/CUDA operators, training frameworks, quantization, and spiking conversion."
+      ]
+    },
+    {
+      "slug": "directions", "emoji": "⏰", "title": "Research Directions",
+      "description": "Current research interests and previous research areas.",
+      "linkLabel": "Explore research interests",
+      "bullets": [
+        "Embodied Intelligence and World Models",
+        "Vision-Language Models and Vision-Language-Action Models",
+        "Neural Differential Equations and Flow Matching",
+        "Spiking Neural Networks",
+        "Computer Vision"
+      ]
+    },
+    {
+      "slug": "work", "emoji": "💼", "title": "Work Experience",
+      "description": "Current industry research, with employer details anonymized.",
+      "linkLabel": "View work experience",
+      "bullets": [
+        "Video understanding and world models for manipulation scenarios.",
+        "Multimodal temporal data, visual and motion representations, and pretrained model adaptation.",
+        "Research group coordination and experimental framework development."
+      ]
+    },
+    {
+      "slug": "research", "emoji": "🔬", "title": "Research Projects",
+      "description": "Selected projects, personal contributions, and experimental results.",
+      "linkLabel": "Explore projects",
+      "bullets": [
+        "Event-based adversarial attacks, VexNet, and custom CUDA operators.",
+        "Language model quantization and temporal-coding spiking conversion.",
+        "Medical image recognition and detection with interdisciplinary teams."
+      ]
+    },
+    {
+      "slug": "publications", "emoji": "📄", "title": "Academic Publications",
+      "description": "Full citations organized by research field.",
+      "linkLabel": "View publications",
+      "bullets": [
+        "Spiking neural networks, neural architectures, computer vision, and remote sensing.",
+        "Explainable learning, sequential learning, and graph learning.",
+        "Work in Neural Networks, Computer Vision and Image Understanding, and NeurIPS 2026 (Main Track Poster)."
+      ]
+    }
+  ]
+}

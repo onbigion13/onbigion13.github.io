@@ -3,344 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>G.t. 霁天</title>
-    <style>
-        :root {
-            color-scheme: light dark;
-            --bg: #ffffff;
-            --surface: #f6f8fa;
-            --nav: rgba(255, 255, 255, 0.96);
-            --text: #1f2328;
-            --muted: #59636e;
-            --accent: #0969da;
-            --accent-strong: #0550ae;
-            --border: #d0d7de;
-            --code-bg: #eff1f3;
-            --hero-1: #f6f8fa;
-            --hero-2: #ddf4ff;
-            --hero-accent-1: rgba(9, 105, 218, 0.10);
-            --hero-accent-2: rgba(84, 174, 255, 0.08);
-        }
-
-        body.dark-mode {
-            --bg: #0d1117;
-            --surface: #161b22;
-            --nav: rgba(13, 17, 23, 0.96);
-            --text: #f0f6fc;
-            --muted: #b1bac4;
-            --accent: #58a6ff;
-            --accent-strong: #79c0ff;
-            --border: #30363d;
-            --code-bg: #21262d;
-            --hero-1: #161b22;
-            --hero-2: #0d1117;
-            --hero-accent-1: rgba(31, 111, 235, 0.22);
-            --hero-accent-2: rgba(88, 166, 255, 0.10);
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-            color: var(--text);
-            background:
-                radial-gradient(circle at top left, var(--hero-1), transparent 35%),
-                radial-gradient(circle at top right, var(--hero-2), transparent 30%),
-                var(--bg);
-            transition: background 0.3s ease, color 0.3s ease;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        .site-nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            border-bottom: 1px solid var(--border);
-            background: var(--nav);
-            backdrop-filter: blur(18px);
-        }
-
-        .nav-inner {
-            width: min(1180px, calc(100vw - 2rem));
-            margin: 0 auto;
-            padding: 0.85rem 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .brand {
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            color: var(--accent-strong);
-            white-space: nowrap;
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-        }
-
-        .nav-links a {
-            color: var(--muted);
-            font-size: 0.92rem;
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent-strong);
-            text-decoration: none;
-        }
-
-        .toggle-btn {
-            border: 1px solid var(--border);
-            background: var(--surface);
-            color: var(--text);
-            padding: 0.45rem 0.8rem;
-            border-radius: 999px;
-            cursor: pointer;
-            font-weight: 700;
-        }
-
-        .toggle-btn:hover {
-            border-color: var(--accent);
-            color: var(--accent-strong);
-        }
-
-        .hero {
-            border-bottom: 1px solid var(--border);
-            background:
-                linear-gradient(135deg, var(--hero-accent-1), var(--hero-accent-2)),
-                var(--surface);
-        }
-
-        .hero-inner {
-            width: min(1180px, calc(100vw - 2rem));
-            margin: 0 auto;
-            padding: 3.5rem 0 2.25rem;
-        }
-
-        main,
-        .content {
-            width: min(980px, calc(100vw - 2rem));
-            margin: 0 auto;
-        }
-
-        main {
-            padding: 2.5rem 0 4rem;
-        }
-
-        h1, h2, h3, #contact {
-            line-height: 1.2;
-            scroll-margin-top: 5.5rem;
-        }
-
-        h1 {
-            margin-top: 0;
-            font-size: clamp(2rem, 5vw, 3.25rem);
-        }
-
-        h2 {
-            margin-top: 3rem;
-            color: var(--accent-strong);
-            border-top: 1px solid var(--border);
-            padding-top: 2rem;
-        }
-
-        h2:first-child {
-            border-top: 0;
-            padding-top: 0;
-            margin-top: 0;
-        }
-
-        h3 {
-            margin-top: 1.8rem;
-        }
-
-        p, li {
-            color: var(--muted);
-            line-height: 1.8;
-        }
-
-        ul {
-            padding-left: 1.25rem;
-        }
-
-        a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        code {
-            background: var(--code-bg);
-            border-radius: 0.4rem;
-            padding: 0.1rem 0.35rem;
-            color: var(--text);
-        }
-
-        @media (max-width: 640px) {
-            .nav-inner {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            .nav-links {
-                justify-content: flex-start;
-                gap: 0.7rem;
-            }
-
-            .hero-inner {
-                padding: 2.25rem 0 1.5rem;
-            }
-
-            main {
-                padding-top: 1.75rem;
-            }
-        }
-    </style>
+    <meta name="description" content="G.t. 霁天 — Computational Mathematics &amp; Artificial Intelligence.">
+    <meta name="color-scheme" content="light dark">
+    <title>Home · G.t. 霁天</title>
+    <script src="assets/theme.js"></script>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-    <nav class="site-nav" aria-label="Primary navigation">
-        <div class="nav-inner">
-            <div class="brand">G.t. 霁天</div>
-            <div class="nav-links">
-                <a href="#research-profile">Profile</a>
-                <a href="#education">Education</a>
-                <a href="#technical-skills-and-languages">Skills</a>
-                <a href="#current-direction-and-fields">Directions</a>
-                <a href="#research-experience">Research</a>
-                <a href="#academic-publications">Publications</a>
-                <a href="#contact">Contact</a>
-                <button class="toggle-btn" type="button" onclick="toggleTheme()">Theme</button>
-            </div>
-        </div>
-    </nav>
-    <header class="hero">
-        <div class="hero-inner">
-            <h1>G.t. 霁天</h1>
-            <p><strong>过去的事就过去吧。</strong></p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html" aria-label="G.t. 霁天 homepage">G.t. <span lang="zh-CN">霁天</span><span class="brand-dot" aria-hidden="true"></span></a>
+            <nav aria-label="Primary navigation"><a href="index.html" aria-current="page">Home</a>
+                <a href="about.html" title="About Me">About</a>
+                <a href="skills.html" title="Technical Skills">Skills</a>
+                <a href="directions.html" title="Research Directions">Directions</a>
+                <a href="work.html" title="Work Experience">Work</a>
+                <a href="research.html" title="Research Projects">Projects</a>
+                <a href="publications.html" title="Academic Publications">Papers</a>
+                <a href="index.html#contact">Contact</a></nav>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" hidden>Dark</button>
         </div>
     </header>
-    <main>
-        <div class="content">
-            <h2 id="research-profile">🧭 Research Profile / 研究简介</h2>
-<p>I am a computational mathematics researcher working on artificial intelligence model design, mathematical modeling, and experimental validation. My research experience spans neural network architectures, computer vision, spiking neural networks, model robustness, and continuous-time generative modeling.</p>
-<p>I am especially interested in building AI methods that connect mathematical structure, model implementation, and real-world data-driven applications.</p>
-<h2 id="education">🎓 Education / 教育背景</h2>
-<ul>
-<li>Ph.D. in Computational Mathematics, Jilin University.</li>
-<li>M.S.-Ph.D. track in Fundamental Mathematics and Computational Mathematics, Jilin University.</li>
-<li>B.S. in Mathematics and Applied Mathematics, Jilin University.</li>
-</ul>
-<h3 id="likes">🎨 Likes / 兴趣爱好</h3>
-<ul>
-<li>🎵 Classical Music and Pink Floyd.</li>
-<li>📚 Marxism and Maoism.</li>
-<li><strong>‍💻</strong> Coding and Gaming.</li>
-<li>🧘 Focusing and Emptying.</li>
-<li>📘 Reading and Writing.</li>
-<li>💼 Working and Relaxing.</li>
-</ul>
-<h2 id="technical-skills-and-languages">🛠️ Technical Skills and Languages / 技术能力与语言</h2>
-<ul>
-<li>&#10084;&#65039; Favourite programming language: <code>C#</code>.</li>
-<li>👨‍💻 Programming languages: <code>Python</code>, <code>C/C++</code>, <code>C#</code>, <code>Rust</code>, <code>HTML</code>, <code>LaTeX</code>.</li>
-<li>😀 AI and data tools: <code>PyTorch</code>, <code>Lightning</code>, <code>Scikit-learn</code>, <code>NumPy</code>.</li>
-<li>🔧 Research engineering: model implementation, CUDA operator development, experiment scripting, debugging, result analysis, and technical writing.</li>
-</ul>
-<h2 id="current-direction-and-fields">⏰ Current direction and fields / 当前研究方向</h2>
-<ul>
-<li>&#127775;  <strong>Embodied Intelligence and World Models / 具身智能与世界模型</strong></li>
-<li>&#127775;  <strong>Vision-Language Models and Vision-Language-Action Models / 视觉语言模型与视觉语言动作模型</strong></li>
-<li>&#127775;  <strong>Neural Differential Equations and Flow Matching / 神经微分方程与流匹配</strong></li>
-<li>&#127775;  <strong>Spiking Neural Networks / 脉冲神经网络</strong></li>
-<li>&#127775;  <strong>Computer Vision / 计算机视觉</strong></li>
-</ul>
-<h2 id="research-experience">🔬 Research Experience / 科研经历</h2>
-<ul>
-<li>Neural network architecture and representation learning: model structure design, feature representation analysis, model explanation, and experimental comparison.</li>
-<li>Temporal modeling, latency optimization, and robustness: adversarial attacks, dynamic training, temporal coding, and efficiency analysis for spiking neural networks.</li>
-<li>Computer vision and interdisciplinary AI: image classification, object detection, segmentation, medical image analysis, remote sensing road extraction, and change detection.</li>
-<li>Continuous-time modeling and generative dynamics: neural differential equations, Flow Matching, data-driven dynamical systems, time-series prediction, and scientific computing.</li>
-<li>Research workflow: literature reading, model reproduction, code implementation, training scripts, ablation studies, result analysis, paper writing, and technical documentation.</li>
-</ul>
-<h2 id="academic-publications">📄 Academic Publications / 学术论文成果</h2>
-<h3 id="spiking-neural-networks-and-neuromorphic-computing">Spiking Neural Networks and Neuromorphic Computing / 脉冲神经网络与神经形态计算</h3>
-<ol>
-<li><p><strong>Xiao Du</strong>, Wanli Shi, Xiaohan Zhao, Yang Cao, Bin Gu, and Tieru Wu. “Raw Event-Based Adversarial Attacks for Spiking Neural Networks with Configurable Latencies.” <strong>Neural Networks</strong>, Volume 193, 2026, 108026, ISSN 0893-6080, <a href="https://doi.org/10.1016/j.neunet.2025.108026">https://doi.org/10.1016/j.neunet.2025.108026</a>.</p>
-</li>
-<li><p><strong>Xiao Du</strong>, Wanli Shi, Hanyuan Zheng, Bhaskar Mukhoty, Yang Cao, Bin Gu, and Tieru Wu. “Dynamic Training of Spiking Neural Networks with Loss-Based Stochastic Latency.” <strong>Computer Vision and Image Understanding</strong>, 2026, 104873, ISSN 1077-3142, <a href="https://doi.org/10.1016/j.cviu.2026.104873">https://doi.org/10.1016/j.cviu.2026.104873</a>.</p>
-</li>
-<li><p>Jinjie Fang, Tianxing Man, <strong>Xiao Du</strong>, Chengxun Jin, Haozhen Zhang, Yi Chang, and Bin Gu. “Achieve Latency-Efficient Temporal-Coding Spiking LLMs via Discretization-Aware Conversion.” <strong>The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Main Track Poster</strong>. <a href="https://openreview.net/forum?id=G3WiNUM5h1">https://openreview.net/forum?id=G3WiNUM5h1</a>.</p>
-</li>
-</ol>
-<h3 id="neural-network-architectures">Neural Network Architectures / 神经网络结构</h3>
-<ol>
-<li><strong>Xiao Du</strong>, Ziyou Guo, Zihao Li, Yang Cao, Xing Chen, and Tieru Wu. “VexNet: Vector-Composed Feature-Oriented Neural Network.” <strong>Electronics</strong>. 2025; 14(9):1897. <a href="https://doi.org/10.3390/electronics14091897">https://doi.org/10.3390/electronics14091897</a>.</li>
-</ol>
-<h3 id="computer-vision-and-image-recognition">Computer Vision and Image Recognition / 计算机视觉与图像识别</h3>
-<ol>
-<li>Shuaichen Liu, <strong>Xiao Du</strong>, and Tieru Wu. “Stacked Multi-Head Cross Attention for Image Recognition.” In Proceedings of the <strong>International Conference on Image Processing, Machine Learning and Pattern Recognition (IPMLP '24)</strong>. Association for Computing Machinery, New York, NY, USA, 376–381. <a href="https://doi.org/10.1145/3700906.3700965">https://doi.org/10.1145/3700906.3700965</a>.</li>
-</ol>
-<h3 id="remote-sensing-and-geospatial-ai">Remote Sensing and Geospatial AI / 遥感与地理空间智能</h3>
-<ol>
-<li>Ruyue Feng, Ziyou Guo, <strong>Xiao Du</strong>, and Tieru Wu. “SAM2-RoadNet: Topology-Aware Multi-Scale Road Extraction from High-Resolution Remote Sensing Images.” <strong>Remote Sensing</strong>. 2026; 18(6):913. <a href="https://doi.org/10.3390/rs18060913">https://doi.org/10.3390/rs18060913</a>.</li>
-</ol>
-<h3 id="explainable-machine-learning-and-tree-models">Explainable Machine Learning and Tree Models / 可解释机器学习与树模型</h3>
-<ol>
-<li><p>Zihao Li, <strong>Xiao Du</strong>, Ao Xu, Tieru Wu, and Yang Cao. “Explaining Tree Ensembles through Single Decision Trees.” <strong>Information Fusion</strong>, Volume 123, 2025, 103244, ISSN 1566-2535, <a href="https://doi.org/10.1016/j.inffus.2025.103244">https://doi.org/10.1016/j.inffus.2025.103244</a>.</p>
-</li>
-<li><p>Zihao Li, <strong>Xiao Du</strong>, Tieru Wu, and Yang Cao. “Explaining Random Forests as Single Decision Trees through Distance Functional Optimization.” <strong>2024 International Joint Conference on Neural Networks (IJCNN)</strong>, Yokohama, Japan, 2024, pp. 1-8, doi: 10.1109/IJCNN60899.2024.10650261.</p>
-</li>
-</ol>
-<h3 id="sequential-and-recurrent-learning">Sequential and Recurrent Learning / 序列与循环神经学习</h3>
-<ol>
-<li>Chen Zhang, Ziyou Guo, Weixin Bu, <strong>Xiao Du</strong>, Runsheng Yu, Yik-Chung Wu, and Ngai Wong. “Nonparametric Teaching of Sequential Properties in Recurrent Neural Learners.” <strong>Submitted to NeurIPS 2026</strong>. <a href="https://openreview.net/forum?id=rQIzp565NP">https://openreview.net/forum?id=rQIzp565NP</a>.</li>
-</ol>
-<h3 id="graph-learning-and-sample-selection">Graph Learning and Sample Selection / 图学习与样本选择</h3>
-<ol>
-<li>Chen Zhang, <strong>Xiao Du</strong>, Ziyou Guo, Weixin Bu, Tieru Wu, Yik-Chung Wu, and Ngai Wong. “Accelerating Graph Property Learning via Evolutionary Sample Selection.” <strong>Submitted to NeurIPS 2026</strong>. <a href="https://openreview.net/forum?id=IzSGuwmz7I">https://openreview.net/forum?id=IzSGuwmz7I</a>.</li>
-</ol>
-<h2 id="past-direction-and-fields">🕰️ Past direction and fields / 过往研究方向</h2>
-<ul>
-<li>&#11088; Convolutional Neural Works</li>
-<li>&#11088; Generative Adversarial Networks</li>
-<li>&#11088; Image Classification, Object Detection, Instance/Semantic Segmentation.</li>
-<li>&#11088; Capsule Networks.</li>
-</ul>
-<h2 id="institutions-where-having-studied-and-worked">🏢 Institutions where having studied and worked / 学习与工作机构</h2>
-<ul>
-<li>🏫 School of Mathematics，School of Artificial Intelligence，Jilin University.</li>
-<li>🏢 Shenzhen City EdgeMed Technology Co., Ltd. / 深圳市精锋医疗科技股份有限公司.</li>
-</ul>
-<h2 id="contact">💬 Contact me / 联系方式</h2>
-<p>​	📧 onbigion@gmail.com; onbigion@live.com.</p>
+    <main id="main" tabindex="-1">
+        <header class="hero">
+    <div class="hero-copy">
+    <p class="eyebrow">Computational Mathematics &amp; Artificial Intelligence</p>
+    <h1>G.t. 霁天</h1>
+    <p class="intro lyrics-light"><span class="lyric-pair"><span lang="en">So, so you think you can tell Heaven from Hell</span><span class="lyric-translation" lang="zh-CN">那么 那么你认为你可以区分天堂与地狱</span></span>
+<span class="lyric-pair"><span lang="en">blue skies from pain</span><span class="lyric-translation" lang="zh-CN">在伤痛中辨别蓝天</span></span></p>
+    <p class="intro lyrics-dark"><span class="lyric-pair"><span lang="en">The lunatic is in the hall</span><span class="lyric-translation" lang="zh-CN">精神分裂者在大厅里</span></span>
+<span class="lyric-pair"><span lang="en">The lunatics are in my hall</span><span class="lyric-translation" lang="zh-CN">精神分裂的人们在我的回廊上</span></span></p>
+    <p class="signature" lang="zh-CN">过去的事就过去吧。</p>
+    <div class="hero-actions"><a href="#overview">Explore my work &#8595;</a><a href="index.html#contact">Get in touch &#8599;</a></div>
+    </div>
+    <aside class="album-exhibit" aria-label="Favorite Pink Floyd albums">
+        <figure class="album-variant album-light">
+            <a href="https://www.pinkfloyd.com/albums/wish-you-were-here/" aria-label="Wish You Were Here on the official Pink Floyd website">
+                <img src="assets/images/wish-you-were-here.webp" width="640" height="640" alt="Wish You Were Here album cover: two men shaking hands, one on fire." decoding="async">
+            </a>
+            <figcaption><span class="album-artist">Pink Floyd</span><a href="https://www.pinkfloyd.com/albums/wish-you-were-here/">Wish You Were Here</a></figcaption>
+        </figure>
+        <figure class="album-variant album-dark">
+            <a href="https://www.pinkfloyd.com/albums/the-dark-side-of-the-moon/" aria-label="The Dark Side of the Moon on the official Pink Floyd website">
+                <img src="assets/images/the-dark-side-of-the-moon.webp" width="640" height="640" alt="The Dark Side of the Moon album cover: a prism dispersing white light into a rainbow." decoding="async">
+            </a>
+            <figcaption><span class="album-artist">Pink Floyd</span><a href="https://www.pinkfloyd.com/albums/the-dark-side-of-the-moon/">The Dark Side of the Moon</a></figcaption>
+        </figure>
+    </aside>
+</header>
+<section id="overview" aria-labelledby="overview-title">
+    <div class="section-heading"><h2 id="overview-title">Overview</h2><span>Six sections. One ongoing exploration.</span></div>
+    <div class="overview-grid"><section class="overview-card" aria-labelledby="about-title">
+    <div class="card-top"><span class="card-number">01 /</span><span class="card-emoji" aria-hidden="true">🧭</span></div>
+    <h3 id="about-title"><a href="about.html">About Me</a></h3>
+    <p class="card-description">Research background, education, and personal interests.</p>
+    <ul><li>Computational mathematics researcher with a Ph.D. from Jilin University.</li>
+<li>Experience spanning neural architectures, computer vision, spiking neural networks, and model robustness.</li>
+<li>Currently studying video understanding and world models for manipulation scenarios.</li></ul>
+    <a class="detail-link" href="about.html">Read about me <span aria-hidden="true">&#8599;</span></a>
+</section>
+<section class="overview-card" aria-labelledby="skills-title">
+    <div class="card-top"><span class="card-number">02 /</span><span class="card-emoji" aria-hidden="true">🛠️</span></div>
+    <h3 id="skills-title"><a href="skills.html">Technical Skills</a></h3>
+    <p class="card-description">Programming, AI frameworks, and research engineering.</p>
+    <ul><li>Python, C/C++, C#, Rust, HTML, and LaTeX.</li>
+<li>PyTorch, PyTorch Lightning, Hugging Face, SpikingJelly, and OpenCV.</li>
+<li>C++/CUDA operators, training frameworks, quantization, and spiking conversion.</li></ul>
+    <a class="detail-link" href="skills.html">View technical skills <span aria-hidden="true">&#8599;</span></a>
+</section>
+<section class="overview-card" aria-labelledby="directions-title">
+    <div class="card-top"><span class="card-number">03 /</span><span class="card-emoji" aria-hidden="true">⏰</span></div>
+    <h3 id="directions-title"><a href="directions.html">Research Directions</a></h3>
+    <p class="card-description">Current research interests and previous research areas.</p>
+    <ul><li>Embodied Intelligence and World Models</li>
+<li>Vision-Language Models and Vision-Language-Action Models</li>
+<li>Neural Differential Equations and Flow Matching</li>
+<li>Spiking Neural Networks</li>
+<li>Computer Vision</li></ul>
+    <a class="detail-link" href="directions.html">Explore research interests <span aria-hidden="true">&#8599;</span></a>
+</section>
+<section class="overview-card" aria-labelledby="work-title">
+    <div class="card-top"><span class="card-number">04 /</span><span class="card-emoji" aria-hidden="true">💼</span></div>
+    <h3 id="work-title"><a href="work.html">Work Experience</a></h3>
+    <p class="card-description">Current industry research, with employer details anonymized.</p>
+    <ul><li>Video understanding and world models for manipulation scenarios.</li>
+<li>Multimodal temporal data, visual and motion representations, and pretrained model adaptation.</li>
+<li>Research group coordination and experimental framework development.</li></ul>
+    <a class="detail-link" href="work.html">View work experience <span aria-hidden="true">&#8599;</span></a>
+</section>
+<section class="overview-card" aria-labelledby="research-title">
+    <div class="card-top"><span class="card-number">05 /</span><span class="card-emoji" aria-hidden="true">🔬</span></div>
+    <h3 id="research-title"><a href="research.html">Research Projects</a></h3>
+    <p class="card-description">Selected projects, personal contributions, and experimental results.</p>
+    <ul><li>Event-based adversarial attacks, VexNet, and custom CUDA operators.</li>
+<li>Language model quantization and temporal-coding spiking conversion.</li>
+<li>Medical image recognition and detection with interdisciplinary teams.</li></ul>
+    <a class="detail-link" href="research.html">Explore projects <span aria-hidden="true">&#8599;</span></a>
+</section>
+<section class="overview-card" aria-labelledby="publications-title">
+    <div class="card-top"><span class="card-number">06 /</span><span class="card-emoji" aria-hidden="true">📄</span></div>
+    <h3 id="publications-title"><a href="publications.html">Academic Publications</a></h3>
+    <p class="card-description">Full citations organized by research field.</p>
+    <ul><li>Spiking neural networks, neural architectures, computer vision, and remote sensing.</li>
+<li>Explainable learning, sequential learning, and graph learning.</li>
+<li>Work in Neural Networks, Computer Vision and Image Understanding, and NeurIPS 2026 (Main Track Poster).</li></ul>
+    <a class="detail-link" href="publications.html">View publications <span aria-hidden="true">&#8599;</span></a>
+</section></div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">💬 Contact me</h2>
+    <p>​	📧 onbigion@gmail.com; onbigion@live.com.</p>
 <p>​	🐦 <a href="https://x.com/GtChoc">G.t 霁天 (@GtChoc) / X</a>.</p>
 <p>​	✈️ <a href="https://t.me/onbigion13">Joe Trump@onbigion13</a></p>
 <p>​	🎮 <a href="https://steamcommunity.com/id/onbigion13/">G.t.霁天 / 348856063</a></p>
 <p>​	📘 <a href="https://www.facebook.com/onbigion13/">霁天(@onbigion13)</a></p>
 
-        </div>
+</section>
     </main>
-    <script>
-        function toggleTheme() {
-            document.body.classList.toggle('dark-mode');
-        }
-    </script>
+    <footer class="site-footer">
+        <a class="brand" href="index.html">G.t. 霁天</a>
+        <p lang="zh-CN">过去的事就过去吧。</p>
+        <div><a href="index.html#contact">Contact</a><a href="https://github.com/onbigion13">GitHub</a></div>
+    </footer>
 </body>
 </html>

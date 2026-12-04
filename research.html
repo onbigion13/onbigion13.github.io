@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Selected projects, personal contributions, and experimental results.">
+    <meta name="color-scheme" content="light dark">
+    <title>Research Projects · G.t. 霁天</title>
+    <script src="assets/theme.js"></script>
+    <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="index.html" aria-label="G.t. 霁天 homepage">G.t. <span lang="zh-CN">霁天</span><span class="brand-dot" aria-hidden="true"></span></a>
+            <nav aria-label="Primary navigation"><a href="index.html">Home</a>
+                <a href="about.html" title="About Me">About</a>
+                <a href="skills.html" title="Technical Skills">Skills</a>
+                <a href="directions.html" title="Research Directions">Directions</a>
+                <a href="work.html" title="Work Experience">Work</a>
+                <a href="research.html" aria-current="page" title="Research Projects">Projects</a>
+                <a href="publications.html" title="Academic Publications">Papers</a>
+                <a href="index.html#contact">Contact</a></nav>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" hidden>Dark</button>
+        </div>
+    </header>
+    <main id="main" tabindex="-1">
+        <div class="breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Research Projects</span></div>
+<header class="page-heading">
+    <p class="eyebrow">05 / 🔬</p>
+    <h1>Research Projects</h1>
+    <p>Selected projects, personal contributions, and experimental results.</p>
+</header>
+<div class="detail-layout detail-research">
+    <aside class="page-toc" aria-label="On this page"><p>On this page</p><a href="#neural-network-robustness-and-custom-operators">Neural Network Robustness and Custom Operators</a>
+<a href="#language-model-quantization-and-spiking-conversion">Language Model Quantization and Spiking Conversion</a>
+<a href="#medical-image-recognition-and-detection">Medical Image Recognition and Detection</a></aside>
+    <article class="prose" aria-label="Research Projects">
+        <h3 id="neural-network-robustness-and-custom-operators">Neural Network Robustness and Custom Operators</h3>
+<p><strong>2022-2025, Algorithm research and development</strong></p>
+<ul>
+<li><strong>Event-based adversarial attacks:</strong> independently designed and implemented attacks on spiking neural networks, including data preprocessing, differentiable frame extraction, and attack optimization. Used Gumbel-Softmax to relax discrete events, adaptive sampling to handle varying inference steps, and L1 regularization to constrain perturbations.</li>
+<li><strong>Attack evaluation:</strong> compared methods and evaluated individual components on four event datasets and two spiking ResNet architectures. On DVS128-Gesture with SpikingJelly ResNet-18, the average attack success rate over 1-16 inference steps reached 91.97%, exceeding the strongest compared fixed-step baseline (Gumbel) by 5.40 percentage points.</li>
+<li><strong>Network design and CUDA development:</strong> proposed VexNet with non-iterative feature aggregation and weight sharing, implemented C++/CUDA operators, and integrated them into the model.</li>
+<li><strong>VexNet evaluation:</strong> the model with weight sharing across all channels achieved 92.52% accuracy on CIFAR-10, improving on the dynamic-routing capsule network by 0.31 percentage points while reducing parameters from 2.59 million to 1.29 million.</li>
+</ul>
+<h3 id="language-model-quantization-and-spiking-conversion">Language Model Quantization and Spiking Conversion</h3>
+<p><strong>First half of 2024 to second half of 2025, Algorithm implementation and experimental framework development</strong></p>
+<ul>
+<li><strong>Language model experiments:</strong> used OmniQuant and PrefixQuant for quantization and spiking conversion experiments on Llama 2 (7B/13B/70B), Llama 3 (8B/70B), Qwen2-7B, and Mistral-7B-v0.3. Implemented algorithms and built the code framework for the temporal-coding spiking LLM paper accepted at NeurIPS 2026.</li>
+<li><strong>Spiking components and evaluation:</strong> implemented multiple spiking neuron types and spiking counterparts of floating-point operators and layers; evaluated conversion errors and downstream task performance in collaboration with theoretical research partners.</li>
+<li><strong>Vision Transformer conversion:</strong> built research code with scaled spiking neurons, quantized activation replacement, and adapted attention and feed-forward modules; implemented training, checkpoint loading, and evaluation of classification accuracy and firing rates across inference step counts.</li>
+</ul>
+<h3 id="medical-image-recognition-and-detection">Medical Image Recognition and Detection</h3>
+<p><strong>2024, Algorithm team lead, collaborating with medical teams at Jilin University</strong></p>
+<ul>
+<li><strong>Algorithm development:</strong> led three master's students in code development and experiments; built image processing, training, and evaluation frameworks using models including ResNet-18, ResNet-50, and VGG-19 for tumor-stroma ratio analysis, cancer image classification, and spinal osteophyte detection.</li>
+<li><strong>Data and annotation:</strong> collaborated with medical teams on image annotation using tools including ImageScope, and organized images and annotations into training and evaluation inputs.</li>
+<li><strong>Team coordination:</strong> coordinated algorithm implementation, model training, and result analysis, and communicated task requirements and experimental findings with medical partners responsible for data and clinical annotation.</li>
+</ul>
+
+        <div class="page-bottom"><a href="index.html">Back to overview</a><a href="index.html#contact">Contact</a></div>
+    </article>
+</div>
+    </main>
+    <footer class="site-footer">
+        <a class="brand" href="index.html">G.t. 霁天</a>
+        <p lang="zh-CN">过去的事就过去吧。</p>
+        <div><a href="index.html#contact">Contact</a><a href="https://github.com/onbigion13">GitHub</a></div>
+    </footer>
+</body>
+</html>
